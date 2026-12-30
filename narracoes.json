@@ -509,5 +509,97 @@
    }
   ],
   "bytes": 209901
+ },
+ "corrida-kids": {
+  "audio": "assets/narracoes/corrida-kids.mp3",
+  "duracao": 48.15,
+  "legendas": [
+   {
+    "ate": 10.88,
+    "texto": "Esporte em Avaré. A Corrida Kids terá participação gratuita e medalhas para todas as crianças, nesta quinta-feira, dia trinta e um de dezembro."
+   },
+   {
+    "ate": 24.37,
+    "texto": "A prova é para crianças e adolescentes de três a quinze anos, na Praça Prefeito Romeu Bretas, a Concha Acústica, dentro da octogésima Corrida Elias Ward."
+   },
+   {
+    "ate": 36.03,
+    "texto": "São quatro categorias por idade, no masculino e no feminino. Todos recebem medalha de participação, e os três primeiros de cada categoria levam troféu."
+   },
+   {
+    "ate": 48.13,
+    "texto": "A participação é gratuita e não inclui camiseta. É só estar no local na chamada da categoria. O horário específico da largada infantil não foi informado."
+   }
+  ],
+  "bytes": 385773
+ },
+ "ubs-costa-azul-furto": {
+  "audio": "assets/narracoes/ubs-costa-azul-furto.mp3",
+  "duracao": 40.06,
+  "legendas": [
+   {
+    "ate": 11.23,
+    "texto": "Policial Avaré em Foco. O furto da fiação elétrica fechou a Unidade Básica de Saúde Deputado Campos Machado, no Costa Azul, em Avaré."
+   },
+   {
+    "ate": 21.5,
+    "texto": "Segundo a Prefeitura, os atendimentos estão suspensos de vinte e nove de dezembro até quatro de janeiro. É o terceiro furto de fiação na unidade."
+   },
+   {
+    "ate": 28.07,
+    "texto": "As receitas solicitadas nesse período ficam disponíveis para retirada no dia seis de janeiro."
+   },
+   {
+    "ate": 40.04,
+    "texto": "A unidade fica na Avenida Constelação, número cem, no Costa Azul três. Telefone: quatorze, três sete três três, sete zero um cinco."
+   }
+  ],
+  "bytes": 321069
+ },
+ "transito-caminhao-castello": {
+  "audio": "assets/narracoes/transito-caminhao-castello.mp3",
+  "duracao": 43.54,
+  "legendas": [
+   {
+    "ate": 14.36,
+    "texto": "Trânsito em Avaré. Um caminhão carregado com material escolar tombou no domingo, dia vinte e sete de dezembro, no quilômetro duzentos e cinquenta da Rodovia Castello Branco, em Avaré."
+   },
+   {
+    "ate": 23.37,
+    "texto": "Segundo o Centro de Controle Multimodal da Artesp, duas pessoas tiveram ferimentos leves e outra saiu ilesa."
+   },
+   {
+    "ate": 33.64,
+    "texto": "A ocorrência foi registrada às duas e dois da tarde. A faixa um e o acostamento ficaram interditados até as cinco da tarde."
+   },
+   {
+    "ate": 43.52,
+    "texto": "Equipes da concessionária e da Polícia Militar Rodoviária atenderam a ocorrência. As circunstâncias do tombamento não foram informadas."
+   }
+  ],
+  "bytes": 348909
+ },
+ "pronto-socorro-desfibriladores": {
+  "audio": "assets/narracoes/pronto-socorro-desfibriladores.mp3",
+  "duracao": 43.89,
+  "legendas": [
+   {
+    "ate": 8.58,
+    "texto": "Saúde em Avaré. O Pronto-Socorro Municipal e a rede de saúde podem receber reforço de desfibriladores."
+   },
+   {
+    "ate": 22.28,
+    "texto": "A Prefeitura homologou registro de preços de cento e oito mil, novecentos e sessenta e sete reais e trinta e nove centavos, publicado no Semanário Oficial de segunda-feira, dia vinte e oito."
+   },
+   {
+    "ate": 31.81,
+    "texto": "O planejamento contempla até dez desfibriladores externos automáticos, com baterias e eletrodos para adultos e crianças."
+   },
+   {
+    "ate": 43.87,
+    "texto": "Atenção: o registro de preços vem antes da compra. Quantidade final, distribuição entre as unidades e prazo de entrega ainda precisam ser confirmados."
+   }
+  ],
+  "bytes": 351597
  }
 }
