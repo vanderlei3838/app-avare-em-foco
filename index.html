@@ -43,6 +43,11 @@ label{font-weight:800;display:block;margin:14px 0 6px}input,textarea,select{widt
 nav{position:fixed;left:0;right:0;bottom:0;background:#071630;border-top:3px solid #d4af37;display:grid;grid-template-columns:repeat(6,1fr);z-index:10;padding-bottom:env(safe-area-inset-bottom)}
 nav button{background:none;border:0;color:#e8d9a8;padding:10px 2px 12px;font-size:12px;font-weight:800;cursor:pointer}
 nav button span{display:block;font-size:21px;margin-bottom:2px}nav button.ativa{color:#071630;background:#d4af37}
+.player{margin-top:14px;background:#020b1e;border:2px solid #d4af37;border-radius:16px;padding:14px;text-align:center}
+.player button{width:100%;border:0;border-radius:12px;padding:14px;font-size:16px;font-weight:900;background:linear-gradient(90deg,#d4af37,#f3d67a);color:#071630;cursor:pointer}
+.player .leg{background:rgba(255,255,255,.08);color:#fff;font-weight:800;font-size:16px;line-height:1.45;border-radius:10px;padding:10px;margin-top:10px;min-height:52px;display:flex;align-items:center;justify-content:center}
+.player .bar{height:8px;background:#263b63;border-radius:99px;overflow:hidden;margin-top:10px}.player .bar i{display:block;height:100%;width:0;background:#d4af37}
+.player .st{color:#e8d9a8;font-weight:700;font-size:13px;margin-top:7px}
 footer{text-align:center;color:#5b6a84;font-size:13px;padding:18px;line-height:1.6}
 @media(min-width:700px){.brand h1{font-size:38px}.hero h2{font-size:38px}}
 </style>
@@ -66,12 +71,12 @@ footer{text-align:center;color:#5b6a84;font-size:13px;padding:18px;line-height:1
    <div class="barra"><i id="progresso"></i></div>
    <div class="status" id="statusVideo">Narração gravada • toque de novo para parar</div>
   </div>
-  <audio id="audioManchete" src="assets/narracao-manchete.mp3" preload="metadata"></audio>
+  <audio id="audioManchete" src="assets/narracoes/ponto-facultativo.mp3" preload="metadata"></audio>
   <p class="fonte" style="color:#e8d9a8">Conferido em 29/12/2026. Fonte: Prefeitura de Avaré e Semanário Oficial, citados na matéria. <a style="color:#f3d67a" href="https://empautaavare.com.br/materia/ponto-facultativo-na-quinta-31-veja-o-que-abre-e-fecha-em-avare-no-ano-my65st54" target="_blank" rel="noopener">Abrir a fonte</a></p>
  </div>
 
  <h2>Comércio do dia<span class="linha"></span></h2>
- <article class="card"><img class="foto" src="assets/andreia.jpg" alt="Andreia Freitas Lingerie"><span class="tag">Vitrine Digital</span>
+ <article class="card" data-narracao="andreia"><img class="foto" src="assets/andreia.jpg" alt="Andreia Freitas Lingerie"><span class="tag">Vitrine Digital</span>
  <h3>Segunda loja da Andreia Freitas Lingerie abriu no Centro</h3>
  <p>Avenida Prefeito Paulo Novaes, 755, Centro. Lingerie, camisolas, pijamas, biquínis, maiôs e saídas de praia, do P ao plus size.</p>
  <a class="btn" href="https://facebook.com/reel/1499125694999600/" target="_blank" rel="noopener">▶ Ver o vídeo da loja</a></article>
@@ -90,14 +95,14 @@ footer{text-align:center;color:#5b6a84;font-size:13px;padding:18px;line-height:1
 </section>
 
 <section id="comercio"><h2>Comércio de Avaré<span class="linha"></span></h2>
- <article class="card"><img class="foto" src="assets/andreia.jpg" alt="Andreia Freitas Lingerie"><span class="tag">Comércio do dia</span><h3>Andreia Freitas Lingerie</h3><p>Segunda loja na Avenida Prefeito Paulo Novaes, 755, Centro. Produtos reais: lingerie, camisolas, pijamas, biquínis, maiôs e saídas de praia, do P ao plus size.</p><a class="btn" href="https://facebook.com/reel/1499125694999600/" target="_blank" rel="noopener">▶ Ver vídeo de cortesia</a></article>
- <article class="card"><img class="foto" src="assets/bigbom.jpg" alt="Big Bom Espetinhos e Porções"><span class="tag">Vitrine Digital</span><h3>Big Bom Espetinhos e Porções</h3><p>Rua Fernando Câmara Ferreira, 95, Água Branca 2. Espetinhos, porções, batata frita, acompanhamentos e feijoada de sábado.</p><a class="btn" href="https://facebook.com/reel/1876475313637173/" target="_blank" rel="noopener">▶ Ver vídeo de cortesia</a></article>
- <article class="card"><img class="foto" src="assets/status-que-vende.jpg" alt="Status que Vende"><span class="tag">Vanderlei Apps</span><h3>Status que Vende: seu produto falando todo dia</h3><p>O comércio manda a foto do produto e recebe vídeo pronto para Status, Reels e Shorts, com propaganda, legenda grande e chamada para pedido no WhatsApp.</p><a class="btn zap" href="https://wa.me/5514991079747?text=Quero%20conhecer%20o%20Status%20que%20Vende" target="_blank" rel="noopener">Pedir uma amostra</a></article>
- <article class="card"><span class="tag">Regra da casa</span><h3>Um vídeo de cortesia para cada comércio</h3><p>A Vitrine Digital Avaré conta a história da loja e faz propaganda dos produtos reais. Dado real, endereço conferido e nada de preço inventado.</p><a class="btn" href="https://www.facebook.com/profile.php?id=61594248441297" target="_blank" rel="noopener">Abrir a Vitrine Digital Avaré</a></article>
+ <article class="card" data-narracao="andreia"><img class="foto" src="assets/andreia.jpg" alt="Andreia Freitas Lingerie"><span class="tag">Comércio do dia</span><h3>Andreia Freitas Lingerie</h3><p>Segunda loja na Avenida Prefeito Paulo Novaes, 755, Centro. Produtos reais: lingerie, camisolas, pijamas, biquínis, maiôs e saídas de praia, do P ao plus size.</p><a class="btn" href="https://facebook.com/reel/1499125694999600/" target="_blank" rel="noopener">▶ Ver vídeo de cortesia</a></article>
+ <article class="card" data-narracao="bigbom"><img class="foto" src="assets/bigbom.jpg" alt="Big Bom Espetinhos e Porções"><span class="tag">Vitrine Digital</span><h3>Big Bom Espetinhos e Porções</h3><p>Rua Fernando Câmara Ferreira, 95, Água Branca 2. Espetinhos, porções, batata frita, acompanhamentos e feijoada de sábado.</p><a class="btn" href="https://facebook.com/reel/1876475313637173/" target="_blank" rel="noopener">▶ Ver vídeo de cortesia</a></article>
+ <article class="card" data-narracao="status-que-vende"><img class="foto" src="assets/status-que-vende.jpg" alt="Status que Vende"><span class="tag">Vanderlei Apps</span><h3>Status que Vende: seu produto falando todo dia</h3><p>O comércio manda a foto do produto e recebe vídeo pronto para Status, Reels e Shorts, com propaganda, legenda grande e chamada para pedido no WhatsApp.</p><a class="btn zap" href="https://wa.me/5514991079747?text=Quero%20conhecer%20o%20Status%20que%20Vende" target="_blank" rel="noopener">Pedir uma amostra</a></article>
+ <article class="card" data-narracao="vitrine-cortesia"><span class="tag">Regra da casa</span><h3>Um vídeo de cortesia para cada comércio</h3><p>A Vitrine Digital Avaré conta a história da loja e faz propaganda dos produtos reais. Dado real, endereço conferido e nada de preço inventado.</p><a class="btn" href="https://www.facebook.com/profile.php?id=61594248441297" target="_blank" rel="noopener">Abrir a Vitrine Digital Avaré</a></article>
 </section>
 
 <section id="vagas"><h2>Vagas de emprego<span class="linha"></span></h2>
- <article class="card"><span class="tag">PAT Avaré</span><h3>Vagas em várias áreas; lista pode mudar sem aviso</h3>
+ <article class="card" data-narracao="pat-vagas"><span class="tag">PAT Avaré</span><h3>Vagas em várias áreas; lista pode mudar sem aviso</h3>
  <p>A Prefeitura informou vagas como atendente de lanchonete, motorista de ônibus urbano, operador de caixa, vendedor e outras.</p>
  <p><strong>Onde:</strong> PAT no Resolve Fácil, prédio do Poupatempo, Avenida Major Rangel, 1800.<br><strong>Telefone:</strong> (14) 3732-1414.</p>
  <p class="fonte">Publicado pela Prefeitura em 22/12/2026. Confirme se a vaga ainda está aberta antes de ir.</p>
@@ -106,11 +111,11 @@ footer{text-align:center;color:#5b6a84;font-size:13px;padding:18px;line-height:1
 </section>
 
 <section id="agenda"><h2>Agenda e promoções<span class="linha"></span></h2>
- <article class="card"><span class="tag">Quarta, 30/12</span><h3>Feira da Lua antecipada</h3><p>Das 17h às 22h30, na Concha Acústica.</p></article>
- <article class="card"><span class="tag">Quarta, 30/12 • 15h30</span><h3>Último prazo do Facilita Avaré</h3><p>Desconto em dívida municipal termina às 15h30. Atendimento de Tributação no Centro Administrativo, Rua Rio Grande do Sul, 1.810.</p></article>
- <article class="card"><span class="tag">Quinta, 31/12</span><h3>Ponto facultativo</h3><p>Urgência e emergência em saúde, Farmácia Municipal Central, assistência social 24 horas, limpeza e varrição seguem mantidos.</p></article>
+ <article class="card" data-narracao="feira-lua"><span class="tag">Quarta, 30/12</span><h3>Feira da Lua antecipada</h3><p>Das 17h às 22h30, na Concha Acústica.</p></article>
+ <article class="card" data-narracao="facilita"><span class="tag">Quarta, 30/12 • 15h30</span><h3>Último prazo do Facilita Avaré</h3><p>Desconto em dívida municipal termina às 15h30. Atendimento de Tributação no Centro Administrativo, Rua Rio Grande do Sul, 1.810.</p></article>
+ <article class="card" data-narracao="ponto-facultativo"><span class="tag">Quinta, 31/12</span><h3>Ponto facultativo</h3><p>Urgência e emergência em saúde, Farmácia Municipal Central, assistência social 24 horas, limpeza e varrição seguem mantidos.</p></article>
  <h2>Promoções do dia<span class="linha"></span></h2>
- <article class="card"><span class="tag">Promoções</span><h3>Nenhuma promoção publicada hoje</h3><p>Comerciante: mande foto, produto e preço que a gente confere e publica aqui. Sem preço inventado.</p>
+ <article class="card" data-narracao="promocoes"><span class="tag">Promoções</span><h3>Nenhuma promoção publicada hoje</h3><p>Comerciante: mande foto, produto e preço que a gente confere e publica aqui. Sem preço inventado.</p>
  <a class="btn zap" href="https://wa.me/5514991079747?text=Quero%20publicar%20uma%20promo%C3%A7%C3%A3o%20no%20Avar%C3%A9%20em%20Foco" target="_blank" rel="noopener">Mandar minha promoção</a></article>
 </section>
 
@@ -148,25 +153,48 @@ fetch('https://api.open-meteo.com/v1/forecast?latitude=-23.0996&longitude=-48.92
  .catch(()=>{$('#clima').textContent='🌡️ Clima de Avaré indisponível agora';});
 
 const NOTICIAS_PADRAO=[
- {tag:'Cidade e serviço',titulo:'Quinta, 31, tem ponto facultativo: veja o que continua funcionando',texto:'Urgência e emergência em saúde, Farmácia Municipal Central, assistência social 24 horas, limpeza e varrição seguem mantidos. A Feira da Lua foi antecipada para quarta, 30, das 17h às 22h30, na Concha Acústica.',fonte:'Conferido em 29/12/2026. Prefeitura de Avaré e Semanário Oficial citados na matéria.',link:'https://empautaavare.com.br/materia/ponto-facultativo-na-quinta-31-veja-o-que-abre-e-fecha-em-avare-no-ano-my65st54'},
- {tag:'Serviço',titulo:'Desconto em dívida municipal termina quarta, 30, às 15h30',texto:'Quem tem dívida com o município precisa ficar atento ao prazo do Facilita Avaré. Atendimento de Tributação no Centro Administrativo, Rua Rio Grande do Sul, 1.810.',fonte:'Conferido em 29/12/2026 na matéria com fontes oficiais citadas.',link:'https://empautaavare.com.br/materia/ponto-facultativo-na-quinta-31-veja-o-que-abre-e-fecha-em-avare-no-ano-my65st54'},
- {tag:'Cidade',titulo:'Avaré decretou emergência por 180 dias após as chuvas',texto:'O Decreto nº 8.957, de 8 de dezembro de 2026, foi publicado no Semanário Oficial Eletrônico nº 2895, de 9 de dezembro. Também foi criado grupo de trabalho de reconstrução.',fonte:'Matéria atualizada em 29/12/2026.',link:'https://www.aconteceavare.com.br/avare-decreta-situacao-emergencia-180-dias-cria-grupo'},
- {tag:'Emprego',titulo:'PAT divulgou vagas em várias áreas; lista pode mudar sem aviso',texto:'Vagas como atendente de lanchonete, motorista de ônibus urbano, operador de caixa, vendedor e outras. PAT no Resolve Fácil, Avenida Major Rangel, 1800. Telefone (14) 3732-1414.',fonte:'Publicado pela Prefeitura em 22/12/2026; confirme antes de ir.',link:'https://avare.sp.gov.br/posto-de-atendimento-ao-trabalhador-divulga-vagas-de-emprego-17/'}
+ {id:'ponto-facultativo',tag:'Cidade e serviço',titulo:'Quinta, 31, tem ponto facultativo: veja o que continua funcionando',texto:'Urgência e emergência em saúde, Farmácia Municipal Central, assistência social 24 horas, limpeza e varrição seguem mantidos. A Feira da Lua foi antecipada para quarta, 30, das 17h às 22h30, na Concha Acústica.',fonte:'Conferido em 29/12/2026. Prefeitura de Avaré e Semanário Oficial citados na matéria.',link:'https://empautaavare.com.br/materia/ponto-facultativo-na-quinta-31-veja-o-que-abre-e-fecha-em-avare-no-ano-my65st54'},
+ {id:'facilita',tag:'Serviço',titulo:'Desconto em dívida municipal termina quarta, 30, às 15h30',texto:'Quem tem dívida com o município precisa ficar atento ao prazo do Facilita Avaré. Atendimento de Tributação no Centro Administrativo, Rua Rio Grande do Sul, 1.810.',fonte:'Conferido em 29/12/2026 na matéria com fontes oficiais citadas.',link:'https://empautaavare.com.br/materia/ponto-facultativo-na-quinta-31-veja-o-que-abre-e-fecha-em-avare-no-ano-my65st54'},
+ {id:'emergencia',tag:'Cidade',titulo:'Avaré decretou emergência por 180 dias após as chuvas',texto:'O Decreto nº 8.957, de 8 de dezembro de 2026, foi publicado no Semanário Oficial Eletrônico nº 2895, de 9 de dezembro. Também foi criado grupo de trabalho de reconstrução.',fonte:'Matéria atualizada em 29/12/2026.',link:'https://www.aconteceavare.com.br/avare-decreta-situacao-emergencia-180-dias-cria-grupo'},
+ {id:'pat-vagas',tag:'Emprego',titulo:'PAT divulgou vagas em várias áreas; lista pode mudar sem aviso',texto:'Vagas como atendente de lanchonete, motorista de ônibus urbano, operador de caixa, vendedor e outras. PAT no Resolve Fácil, Avenida Major Rangel, 1800. Telefone (14) 3732-1414.',fonte:'Publicado pela Prefeitura em 22/12/2026; confirme antes de ir.',link:'https://avare.sp.gov.br/posto-de-atendimento-ao-trabalhador-divulga-vagas-de-emprego-17/'}
 ];
 function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function desenharNoticias(lista){
- const html=lista.map(n=>'<article class="card"><span class="tag">'+esc(n.tag)+'</span><h3>'+esc(n.titulo)+'</h3><p>'+esc(n.texto)+'</p><p class="fonte">'+esc(n.fonte)+'</p>'+(n.link?'<a class="btn" target="_blank" rel="noopener" href="'+esc(n.link)+'">Abrir a fonte</a>':'')+'</article>').join('');
- $('#listaNoticias').innerHTML=html;$('#ultimas').innerHTML=lista.slice(0,2).map(n=>'<article class="card"><span class="tag">'+esc(n.tag)+'</span><h3>'+esc(n.titulo)+'</h3><p>'+esc(n.texto)+'</p></article>').join('');
+ const html=lista.map(n=>'<article class="card" data-narracao="'+esc(n.id||'')+'"><span class="tag">'+esc(n.tag)+'</span><h3>'+esc(n.titulo)+'</h3><p>'+esc(n.texto)+'</p><p class="fonte">'+esc(n.fonte)+'</p>'+(n.link?'<a class="btn" target="_blank" rel="noopener" href="'+esc(n.link)+'">Abrir a fonte</a>':'')+'</article>').join('');
+ $('#listaNoticias').innerHTML=html;$('#ultimas').innerHTML=lista.slice(0,2).map(n=>'<article class="card" data-narracao="'+esc(n.id||'')+'"><span class="tag">'+esc(n.tag)+'</span><h3>'+esc(n.titulo)+'</h3><p>'+esc(n.texto)+'</p></article>').join('');
 }
 desenharNoticias(NOTICIAS_PADRAO);
-fetch('noticias.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&Array.isArray(d.noticias)&&d.noticias.length)desenharNoticias(d.noticias)}).catch(()=>{});
+fetch('noticias.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&Array.isArray(d.noticias)&&d.noticias.length){desenharNoticias(d.noticias);montarPlayers(document)}}).catch(()=>{});
 
+
+const NARRACOES={"ponto-facultativo": {"audio": "assets/narracoes/ponto-facultativo.mp3", "duracao": 28.15, "legendas": [{"ate": 2.88, "texto": "Boa noite. Avaré em Foco."}, {"ate": 8.11, "texto": "Quinta-feira, dia trinta e um, tem ponto facultativo em Avaré."}, {"ate": 18.51, "texto": "Urgência e emergência em saúde, Farmácia Municipal Central, assistência social vinte e quatro horas, limpeza e varrição seguem mantidos."}, {"ate": 28.13, "texto": "A Feira da Lua foi antecipada para quarta-feira, dia trinta, das cinco da tarde às dez e meia da noite, na Concha Acústica."}], "bytes": 225645}, "facilita": {"audio": "assets/narracoes/facilita.mp3", "duracao": 24.57, "legendas": [{"ate": 8.97, "texto": "Atenção, Avaré. O desconto em dívida municipal termina nesta quarta-feira, dia trinta, às três e meia da tarde."}, {"ate": 15.63, "texto": "Quem tem dívida com o município precisa ficar atento ao prazo do Facilita Avaré."}, {"ate": 24.55, "texto": "O atendimento de Tributação é no Centro Administrativo, na Rua Rio Grande do Sul, número mil oitocentos e dez."}], "bytes": 197037}, "emergencia": {"audio": "assets/narracoes/emergencia.mp3", "duracao": 27.96, "legendas": [{"ate": 6.71, "texto": "Avaré decretou situação de emergência por cento e oitenta dias, depois das chuvas."}, {"ate": 22.8, "texto": "O decreto número oito mil novecentos e cinquenta e sete, de oito de dezembro de dois mil e vinte e seis, foi publicado no Semanário Oficial Eletrônico número dois mil oitocentos e noventa e cinco, de nove de dezembro."}, {"ate": 27.94, "texto": "Também foi criado um grupo de trabalho para a reconstrução da cidade."}], "bytes": 224301}, "pat-vagas": {"audio": "assets/narracoes/pat-vagas.mp3", "duracao": 37.97, "legendas": [{"ate": 9.31, "texto": "O Posto de Atendimento ao Trabalhador de Avaré divulgou vagas em várias áreas, e a lista pode mudar sem aviso."}, {"ate": 20.11, "texto": "Entre as vagas informadas pela Prefeitura estão atendente de lanchonete, motorista de ônibus urbano, operador de caixa e vendedor."}, {"ate": 33.59, "texto": "O PAT fica no Resolve Fácil, no prédio do Poupatempo, Avenida Major Rangel, número mil e oitocentos. Telefone: quatorze, três sete três dois, um quatro um quatro."}, {"ate": 37.95, "texto": "Confirme se a vaga ainda está aberta antes de ir."}], "bytes": 304365}, "andreia": {"audio": "assets/narracoes/andreia.mp3", "duracao": 28.31, "legendas": [{"ate": 7.92, "texto": "Comércio de Avaré em destaque. A segunda loja da Andreia Freitas Lingerie abriu no Centro da cidade."}, {"ate": 15.28, "texto": "A nova loja fica na Avenida Prefeito Paulo Novaes, número setecentos e cinquenta e cinco."}, {"ate": 28.29, "texto": "Na Vitrine Digital, a propaganda mostra os produtos da loja: lingerie, camisolas, pijamas, biquínis, maiôs e saídas de praia, do tamanho P ao plus size."}], "bytes": 226989}, "bigbom": {"audio": "assets/narracoes/bigbom.mp3", "duracao": 21.66, "legendas": [{"ate": 6.1, "texto": "O Big Bom Espetinhos e Porções entrou para a Vitrine Digital Avaré."}, {"ate": 13.58, "texto": "O ponto fica na Rua Fernando Câmara Ferreira, número noventa e cinco, no bairro Água Branca dois."}, {"ate": 21.64, "texto": "O vídeo apresenta espetinhos, porções, batata frita, acompanhamentos e a feijoada de sábado."}], "bytes": 173805}, "status-que-vende": {"audio": "assets/narracoes/status-que-vende.mp3", "duracao": 25.14, "legendas": [{"ate": 4.71, "texto": "Status que Vende: o seu produto falando todo dia."}, {"ate": 16.85, "texto": "O comércio manda a foto do produto e recebe o vídeo pronto para Status, Reels e Shorts, com propaganda, legenda grande e chamada para pedido no WhatsApp."}, {"ate": 25.12, "texto": "Começando em Avaré, para comércio de qualquer cidade. Peça uma amostra pelo WhatsApp Business da Vanderlei Apps."}], "bytes": 201645}, "vitrine-cortesia": {"audio": "assets/narracoes/vitrine-cortesia.mp3", "duracao": 18.01, "legendas": [{"ate": 4.75, "texto": "Um vídeo de cortesia para cada comércio de Avaré."}, {"ate": 11.41, "texto": "A Vitrine Digital conta a história da loja e também faz a propaganda dos produtos reais."}, {"ate": 17.99, "texto": "É a regra da casa: dado real, endereço conferido e nada de preço inventado."}], "bytes": 144621}, "feira-lua": {"audio": "assets/narracoes/feira-lua.mp3", "duracao": 13.26, "legendas": [{"ate": 7.27, "texto": "Agenda de Avaré. A Feira da Lua foi antecipada para esta quarta-feira, dia trinta de dezembro."}, {"ate": 13.24, "texto": "O horário é das cinco da tarde às dez e meia da noite, na Concha Acústica."}], "bytes": 106605}, "promocoes": {"audio": "assets/narracoes/promocoes.mp3", "duracao": 15.92, "legendas": [{"ate": 3.44, "texto": "Promoções do dia no Avaré em Foco."}, {"ate": 6.5, "texto": "Hoje, nenhuma promoção foi publicada."}, {"ate": 15.9, "texto": "Comerciante: mande foto, produto e preço pelo WhatsApp Business, que a gente confere e publica aqui. Sem preço inventado."}], "bytes": 127917}};
+function montarPlayers(raiz){
+ (raiz||document).querySelectorAll('[data-narracao]').forEach(card=>{
+  const id=card.dataset.narracao, info=NARRACOES[id];
+  if(!info||card.querySelector('.player'))return;
+  const div=document.createElement('div');div.className='player';
+  div.innerHTML='<button type="button">▶ Assistir e ouvir com voz de jornal</button><div class="leg">Legenda aparece aqui, acompanhando a narração.</div><div class="bar"><i></i></div><div class="st">Narração gravada desta matéria • '+Math.round(info.duracao)+' segundos</div><audio preload="none" src="'+info.audio+'"></audio>';
+  card.appendChild(div);
+  const btn=div.querySelector('button'),leg=div.querySelector('.leg'),bar=div.querySelector('.bar i'),st=div.querySelector('.st'),au=div.querySelector('audio');
+  btn.onclick=()=>{
+    document.querySelectorAll('audio').forEach(o=>{if(o!==au&&!o.paused)o.pause()});
+    if(au.paused){au.play().then(()=>{btn.textContent='⏸ Pausar a narração';st.textContent='Tocando agora • legenda acompanhando a voz'}).catch(()=>{st.textContent='Toque de novo para ouvir'});}
+    else{au.pause();btn.textContent='▶ Continuar ouvindo com voz de jornal';st.textContent='Pausado';}
+  };
+  au.addEventListener('timeupdate',()=>{
+    const d=au.duration||info.duracao;bar.style.width=Math.min(100,au.currentTime/d*100)+'%';
+    const atual=info.legendas.find(l=>au.currentTime<l.ate)||info.legendas[info.legendas.length-1];
+    if(atual)leg.textContent=atual.texto;
+  });
+  au.addEventListener('ended',()=>{btn.textContent='▶ Ouvir de novo com voz de jornal';st.textContent='Terminou';bar.style.width='100%'});
+ });
+}
+montarPlayers(document);
 const CENAS=[
- {ate:6,cena:'🎙️ Boa noite.<br>Avaré em Foco.',leg:'Boa noite. Avaré em Foco.'},
- {ate:16,cena:'📅 Quinta-feira, dia 31<br>ponto facultativo',leg:'Quinta-feira, dia 31, tem ponto facultativo em Avaré.'},
- {ate:26,cena:'🏥 Saúde de urgência<br>segue funcionando',leg:'Urgência, Farmácia Municipal Central e assistência social 24 horas seguem mantidos.'},
- {ate:34,cena:'🌙 Feira da Lua<br>quarta, dia 30',leg:'Feira da Lua antecipada para quarta, dia 30, das 17h às 22h30, na Concha Acústica.'},
- {ate:99,cena:'📰 Avaré em Foco<br>notícia conferida',leg:'Avaré em Foco: notícia da cidade conferida na fonte.'}
+ {ate:2.88,cena:'🎙️ Boa noite.<br>Avaré em Foco.',leg:'Boa noite. Avaré em Foco.'},
+ {ate:8.11,cena:'📅 Quinta-feira, dia 31<br>ponto facultativo',leg:'Quinta-feira, dia trinta e um, tem ponto facultativo em Avaré.'},
+ {ate:18.51,cena:'🏥 Saúde de urgência<br>segue funcionando',leg:'Urgência e emergência em saúde, Farmácia Municipal Central, assistência social vinte e quatro horas, limpeza e varrição seguem mantidos.'},
+ {ate:99,cena:'🌙 Feira da Lua<br>quarta, dia 30',leg:'A Feira da Lua foi antecipada para quarta-feira, dia trinta, das cinco da tarde às dez e meia da noite, na Concha Acústica.'}
 ];
 const audio=$('#audioManchete');
 function alternarVideo(){
@@ -175,7 +203,7 @@ function alternarVideo(){
 }
 $('#videoManchete').addEventListener('click',alternarVideo);
 audio.addEventListener('timeupdate',()=>{
- const t=audio.currentTime,d=audio.duration||40.7;$('#progresso').style.width=Math.min(100,t/d*100)+'%';
+ const t=audio.currentTime,d=audio.duration||28.15;$('#progresso').style.width=Math.min(100,t/d*100)+'%';
  const c=CENAS.find(x=>t<x.ate)||CENAS[CENAS.length-1];$('#cenaTexto').innerHTML=c.cena;$('#legendaTexto').textContent=c.leg;
 });
 audio.addEventListener('ended',()=>{$('#btnPlay').textContent='▶';$('#statusVideo').textContent='Terminou • toque para ouvir de novo';$('#progresso').style.width='100%'});
