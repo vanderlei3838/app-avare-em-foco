@@ -2,6 +2,38 @@
  "atualizado_em": "2026-12-30",
  "noticias": [
   {
+   "id": "corrida-kids",
+   "tag": "Esporte • 31/12",
+   "titulo": "Corrida Kids gratuita, com medalha para todas as crianças, na quinta, 31",
+   "texto": "Crianças e adolescentes de 3 a 15 anos participam de graça da Corrida Kids, na quinta, 31, na Praça Prefeito Romeu Bretas (Concha Acústica), dentro da 80ª Corrida Elias Ward. São quatro categorias por idade, masculino e feminino; todos levam medalha e os três primeiros de cada categoria, troféu. Não inclui camiseta: é só estar no local na chamada da categoria. O horário específico da largada infantil não foi informado.",
+   "fonte": "Fonte: Em Pauta Avaré, publicado em 30/12/2026.",
+   "link": "https://empautaavare.com.br/materia/corrida-kids-tera-participacao-gratuita-e-medalhas-para-todas-as-crian-myaa3wc8"
+  },
+  {
+   "id": "pronto-socorro-desfibriladores",
+   "tag": "Saúde • 29/12",
+   "titulo": "Pronto-Socorro pode ganhar até 10 desfibriladores; registro é de R$ 108.967,39",
+   "texto": "A Prefeitura homologou registro de preços de R$ 108.967,39 para eventual aquisição de desfibriladores externos automáticos, baterias e eletrodos para o Pronto-Socorro Municipal e demais unidades, publicado no Semanário Oficial de segunda, 28. O planejamento contempla até 10 aparelhos. Registro de preços vem antes da compra: quantidade final, distribuição e prazo de entrega ainda precisam ser confirmados.",
+   "fonte": "Fonte: Em Pauta Avaré, com homologação no Semanário Oficial, publicado em 29/12/2026.",
+   "link": "https://empautaavare.com.br/materia/avare-preve-reforco-no-atendimento-do-pronto-socorro-e-da-rede-municip-my95ez9h"
+  },
+  {
+   "id": "ubs-costa-azul-furto",
+   "tag": "Polícia e saúde • 28/12",
+   "titulo": "Furto de fiação fecha UBS do Costa Azul até 4 de janeiro",
+   "texto": "A UBS Deputado Campos Machado, no Costa Azul, está sem atendimento de 29 de dezembro a 4 de janeiro após o furto da fiação elétrica — o terceiro furto de fiação na unidade, segundo a Prefeitura. Receitas solicitadas no período ficam para retirada em 6 de janeiro. Avenida Constelação, 100, Costa Azul III. Telefone (14) 3733-7015.",
+   "fonte": "Fontes: Prefeitura de Avaré, g1 Itapetininga e Região e Em Pauta Avaré, publicados em 28/12/2026.",
+   "link": "https://empautaavare.com.br/materia/ubs-do-costa-azul-ficara-fechada-de-29-de-dezembro-a-4-de-janeiro-em-a-my7o0zwh"
+  },
+  {
+   "id": "transito-caminhao-castello",
+   "tag": "Trânsito • 27/12",
+   "titulo": "Caminhão com material escolar tomba na Castello Branco, em Avaré",
+   "texto": "Um caminhão carregado com cerca de 1.800 kg de material escolar e uniformes tombou no domingo, 27, no km 250 da Rodovia Castello Branco (SP-280), em Avaré. Segundo o CCM da Artesp, duas pessoas tiveram ferimentos leves e outra saiu ilesa. A faixa 1 e o acostamento ficaram interditados das 14h02 às 17h; equipes da concessionária e da Polícia Militar Rodoviária atenderam. As circunstâncias não foram informadas.",
+   "fonte": "Fontes: A Voz do Vale, com informações do CCM/Artesp e da SPVias, publicado em 29/12/2026; ocorrência de 27/12/2026.",
+   "link": "https://radiomercosur.org/2026/12/29/brasil-caminhao-com-material-escolar-tomba-na-castello-branco-e-deixa-dois-feridos-em-avare/"
+  },
+  {
    "id": "operacao-ano-novo",
    "tag": "Estradas • 30/12",
    "titulo": "Operação Ano-Novo prevê 49 mil veículos na Rodovia João Mellão",
