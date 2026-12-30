@@ -7,11 +7,11 @@
 <meta name="description" content="Notícias de Avaré conferidas na fonte, comércio da cidade, vagas, agenda e denúncia do leitor.">
 <meta name="theme-color" content="#fff8e1">
 <meta name="color-scheme" content="light">
-<link rel="manifest" href="manifest.webmanifest?v=6">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/icon-bandeira-32.png?v=6">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-bandeira-192.png?v=6">
-<link rel="shortcut icon" href="favicon.ico?v=6">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/icon-bandeira-180.png?v=6">
+<link rel="manifest" href="manifest.webmanifest?v=7">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icon-bandeira-32.png?v=7">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-bandeira-192.png?v=7">
+<link rel="shortcut icon" href="favicon.ico?v=7">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icon-bandeira-180.png?v=7">
 <style>
 /* TEMA CLARO OFICIAL TRAVADO 2026-12-30: fundo claro creme/branco, texto azul-marinho, dourado. Nao voltar tema escuro sem ordem expressa do Vanderlei. Bandeira mantida, zero voz robo. */
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f7f1df;color:#13233f;padding-bottom:92px}
@@ -59,7 +59,7 @@ footer{text-align:center;color:#5b6a84;font-size:13px;padding:18px;line-height:1
 </head>
 <body>
 <header class="top">
- <div class="brand"><img src="assets/icon-bandeira-192.png?v=6" alt="Bandeira oficial de Avaré"><div><h1>Avaré em Foco</h1><p>Notícia da cidade conferida na fonte • Vitrine Digital Avaré</p></div></div>
+ <div class="brand"><img src="assets/icon-bandeira-192.png?v=7" alt="Bandeira oficial de Avaré"><div><h1>Avaré em Foco</h1><p>Notícia da cidade conferida na fonte • Vitrine Digital Avaré</p></div></div>
  <div class="meta"><span class="chip" id="dataHoje">Avaré/SP</span><span class="chip" id="clima">Clima de Avaré carregando…</span><span class="chip">Atualizado em 29/12/2026</span></div>
  <figure class="bandeira"><img src="assets/bandeira-avare.jpg" alt="Bandeira oficial de Avaré"><figcaption>Bandeira oficial de Avaré</figcaption></figure>
  <button class="install" id="btnInstalar">📲 Instalar o aplicativo Avaré em Foco<small>Grátis, direto no seu celular, sem loja de aplicativos</small></button>
@@ -96,7 +96,7 @@ footer{text-align:center;color:#5b6a84;font-size:13px;padding:18px;line-height:1
 </section>
 
 <section id="noticias"><h2>Notícias de Avaré<span class="linha"></span></h2>
- <p class="aviso">Todo dia de manhã a Neném confere Prefeitura, Semanário Oficial, Câmara, Defesa Civil, PAT, ACIA e imprensa local. Nada entra sem conferir a fonte.</p>
+ <p class="aviso">Todo dia de manhã a redação confere Prefeitura, Semanário Oficial, Câmara, Defesa Civil, PAT, ACIA e imprensa local. Nada entra sem conferir a fonte.</p>
  <div id="listaNoticias"></div>
 </section>
 
@@ -229,7 +229,7 @@ $('#btnInstalar').onclick=async()=>{
  else{alert('Para instalar: toque nos três pontinhos do navegador e escolha “Instalar aplicativo” ou “Adicionar à tela inicial”.');}
 };
 window.addEventListener('appinstalled',()=>{$('#btnInstalar').innerHTML='✅ Aplicativo instalado<small>Avaré em Foco já está na sua tela inicial</small>';});
-if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js?v=6').catch(()=>{}));}
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js?v=7').catch(()=>{}));}
 </script>
 </body>
 </html>
