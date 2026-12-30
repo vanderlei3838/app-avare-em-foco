@@ -1,5 +1,5 @@
-const CACHE='avare-em-foco-app-v1';
-const ARQUIVOS=['./','index.html','manifest.webmanifest','noticias.json','assets/icon-192.png','assets/icon-512.png','assets/andreia.jpg','assets/bigbom.jpg','assets/status-que-vende.jpg','assets/narracao-manchete.mp3'];
+const CACHE='avare-em-foco-app-v2';
+const ARQUIVOS=['./','index.html','manifest.webmanifest','noticias.json','assets/icon-192.png','assets/icon-512.png','assets/andreia.jpg','assets/bigbom.jpg','assets/status-que-vende.jpg','assets/narracao-manchete.mp3','assets/narracoes/ponto-facultativo.mp3','assets/narracoes/facilita.mp3','assets/narracoes/emergencia.mp3','assets/narracoes/pat-vagas.mp3','assets/narracoes/andreia.mp3','assets/narracoes/bigbom.mp3','assets/narracoes/status-que-vende.mp3','assets/narracoes/vitrine-cortesia.mp3','assets/narracoes/feira-lua.mp3','assets/narracoes/promocoes.mp3'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ARQUIVOS)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
