@@ -1,1 +1,87 @@
-{"background_color":"#071630","description":"Notícias de Avaré conferidas na fonte, comércio, vagas, agenda e denúncia do leitor.","display":"standalone","icons":[{"purpose":"any maskable","sizes":"192x192","src":"assets/icon-192.png","type":"image/png"},{"purpose":"any maskable","sizes":"512x512","src":"assets/icon-512.png","type":"image/png"}],"lang":"pt-BR","name":"Avaré em Foco","orientation":"portrait","scope":".","short_name":"Avaré em Foco","start_url":".","theme_color":"#071630"}
+{
+ "background_color": "#071630",
+ "description": "Notícias de Avaré conferidas na fonte, comércio, vagas, agenda e denúncia do leitor.",
+ "display": "standalone",
+ "icons": [
+  {
+   "purpose": "any",
+   "sizes": "48x48",
+   "src": "assets/icon-bandeira-48.png?v=5",
+   "type": "image/png"
+  },
+  {
+   "purpose": "any",
+   "sizes": "72x72",
+   "src": "assets/icon-bandeira-72.png?v=5",
+   "type": "image/png"
+  },
+  {
+   "purpose": "any",
+   "sizes": "96x96",
+   "src": "assets/icon-bandeira-96.png?v=5",
+   "type": "image/png"
+  },
+  {
+   "purpose": "any",
+   "sizes": "128x128",
+   "src": "assets/icon-bandeira-128.png?v=5",
+   "type": "image/png"
+  },
+  {
+   "purpose": "any",
+   "sizes": "144x144",
+   "src": "assets/icon-bandeira-144.png?v=5",
+   "type": "image/png"
+  },
+  {
+   "purpose": "any",
+   "sizes": "152x152",
+   "src": "assets/icon-bandeira-152.png?v=5",
+   "type": "image/png"
+  },
+  {
+   "purpose": "any",
+   "sizes": "180x180",
+   "src": "assets/icon-bandeira-180.png?v=5",
+   "type": "image/png"
+  },
+  {
+   "purpose": "any",
+   "sizes": "192x192",
+   "src": "assets/icon-bandeira-192.png?v=5",
+   "type": "image/png"
+  },
+  {
+   "purpose": "any",
+   "sizes": "384x384",
+   "src": "assets/icon-bandeira-384.png?v=5",
+   "type": "image/png"
+  },
+  {
+   "purpose": "any",
+   "sizes": "512x512",
+   "src": "assets/icon-bandeira-512.png?v=5",
+   "type": "image/png"
+  },
+  {
+   "purpose": "maskable",
+   "sizes": "192x192",
+   "src": "assets/icon-bandeira-maskable-192.png?v=5",
+   "type": "image/png"
+  },
+  {
+   "purpose": "maskable",
+   "sizes": "512x512",
+   "src": "assets/icon-bandeira-maskable-512.png?v=5",
+   "type": "image/png"
+  }
+ ],
+ "id": ".?v=5",
+ "lang": "pt-BR",
+ "name": "Avaré em Foco",
+ "orientation": "portrait",
+ "scope": ".",
+ "short_name": "Avaré em Foco",
+ "start_url": ".?v=5",
+ "theme_color": "#071630"
+}
