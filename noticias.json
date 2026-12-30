@@ -1,37 +1,101 @@
 {
- "atualizado_em": "2026-12-29",
+ "atualizado_em": "2026-12-30",
  "noticias": [
   {
-   "fonte": "Conferido em 29/12/2026. Prefeitura de Avaré e Semanário Oficial citados na matéria.",
-   "link": "https://empautaavare.com.br/materia/ponto-facultativo-na-quinta-31-veja-o-que-abre-e-fecha-em-avare-no-ano-my65st54",
+   "id": "operacao-ano-novo",
+   "tag": "Estradas • 30/12",
+   "titulo": "Operação Ano-Novo prevê 49 mil veículos na Rodovia João Mellão",
+   "texto": "A SPVias iniciou nesta quarta, 30, a Operação Ano-Novo, que vai até domingo, 3 de janeiro de 2027. A estimativa é de 649 mil veículos nas rodovias da concessionária, cerca de 49 mil na Rodovia João Mellão (SP-255). Picos: quarta, 30, das 16h às 20h; quinta, 31, das 9h às 14h; retorno domingo, 3, das 15h às 22h. Emergência gratuita 24 horas: 0800 703 5030.",
+   "fonte": "Fonte: Em Pauta Avaré, com informações da SPVias. Conferido em 30/12/2026.",
+   "link": "https://empautaavare.com.br/materia/operacao-ano-novo-comeca-nesta-quarta-feira-e-preve-49-mil-veiculos-na-my958n6m"
+  },
+  {
+   "id": "falta-agua-vila-jardim",
+   "tag": "Água • 30/12",
+   "titulo": "Moradores da Vila Jardim relatam falta de água nesta quarta",
+   "texto": "Moradores da Vila Jardim relatam desabastecimento nesta quarta, 30. Avaré e Arandu já tiveram instabilidade no abastecimento durante o Natal. A dimensão do problema e a previsão de regularização ainda não tinham confirmação da Sabesp até o fechamento. Para registrar: 0800 055 0195 ou WhatsApp (11) 3388-8000.",
+   "fonte": "Fonte: Em Pauta Avaré. Conferido em 30/12/2026.",
+   "link": "https://empautaavare.com.br/materia/falta-de-agua-volta-a-atingir-moradores-de-avare-enquanto-municipios-d-myajo8p3"
+  },
+  {
+   "id": "corrida-elias-ward",
+   "tag": "Esporte • 31/12",
+   "titulo": "80ª Corrida Elias Ward encerra o ano esportivo na quinta, 31",
+   "texto": "A 80ª edição da Corrida Elias Ward será quinta, 31 de dezembro, a partir das 18h, na Praça Prefeito Romeu Bretas (Concha Acústica). Tem corrida de 7 km, caminhada de 3 km e Corrida Kids, com mais de R$ 50 mil em premiação. Organização da Prefeitura, pela Secretaria de Esporte e Lazer.",
+   "fonte": "Fonte: Em Pauta Avaré, publicado em 30/12/2026.",
+   "link": "https://empautaavare.com.br/materia/80-edicao-da-corrida-elias-ward-encerra-o-ano-esportivo-em-avare-e-cel-mya94brg"
+  },
+  {
+   "id": "santa-casa-cirurgia",
+   "tag": "Saúde • 30/12",
+   "titulo": "Santa Casa abre duas vagas para formação em Cirurgia Geral",
+   "texto": "São duas vagas no Programa de Treinamento em Cirurgia Geral, credenciado pelo Colégio Brasileiro de Cirurgiões (CBC), com duração de 3 anos, teórico e prático. Edital pelo e-mail adm@santacasaavare.com.br ou em santacasaavare.com.br, na página de editais. Santa Casa: Rua Paraíba, 1003, Centro. Telefone (14) 3711-9100.",
+   "fonte": "Fonte: Em Pauta Avaré / Santa Casa / CBC, publicado em 30/12/2026.",
+   "link": "https://empautaavare.com.br/materia/santa-casa-de-avare-anuncia-duas-vagas-para-formacao-medica-em-cirurgi-myac8sgs"
+  },
+  {
+   "id": "vacinacao-antirrabica",
+   "tag": "Pets • 30/12",
+   "titulo": "Vacinação antirrábica imuniza quase 500 animais; campanha soma 8.183 pets",
+   "texto": "A ação mais recente imunizou quase 500 animais e a campanha já soma 8.183 pets vacinados. A próxima será em 5 de janeiro de 2027, das 10h às 14h, na Clínica Veterinária Municipal, Rua Seme Jubram, 980, Jardim Paraíso.",
+   "fonte": "Fonte: Em Pauta Avaré, publicado em 30/12/2026.",
+   "link": "https://empautaavare.com.br/materia/vacinacao-antirrabica-imuniza-quase-500-animais-em-avare-e-campanha-ja-myaargmx"
+  },
+  {
+   "id": "pat-vagas",
+   "tag": "Emprego • PAT",
+   "titulo": "PAT tem 66 vagas em 32 funções; confirme antes de ir",
+   "texto": "Boletim de 22/12: 66 vagas em 32 funções, com destaque para 15 de atendente de lanchonete e 10 de motorista de ônibus urbano. PAT no Resolve Fácil, prédio do Poupatempo, Avenida Major Rangel, 1800. Telefone (14) 3732-1414. Confirme antes, porque a lista pode mudar sem aviso.",
+   "fonte": "Fonte: Prefeitura de Avaré / Em Pauta Avaré, conferido em 30/12/2026. Boletim de 22/12/2026.",
+   "link": "https://avare.sp.gov.br/posto-de-atendimento-ao-trabalhador-divulga-vagas-de-emprego-17/"
+  },
+  {
+   "id": "balanco-industria-comercio",
+   "tag": "Economia • 29/12",
+   "titulo": "Indústria e Comércio fecha 2026 com R$ 2,6 milhões em crédito e 562 recolocações",
+   "texto": "A Secretaria de Indústria e Comércio de Avaré apresentou o balanço de 2026: R$ 2,6 milhões em crédito e 562 recolocações profissionais, segundo os resultados apresentados pela secretaria.",
+   "fonte": "Fonte: A Voz do Vale, publicado em 29/12/2026.",
+   "link": "https://www.instagram.com/p/DhiRByWgjaC/"
+  },
+  {
+   "id": "temporal-vila-martins",
+   "tag": "Temporal • 27/12",
+   "titulo": "Temporal inundou rua na Vila Martins III e causou estragos em clube",
+   "texto": "O temporal de domingo, 27/12, inundou a Rua Nicola Pizza, na Vila Martins III, e causou estragos na Associação Athlética Avareense, fechada na segunda, 28, para reparos. A Defesa Civil mantém alerta. Emergências: 199 (Defesa Civil) e 193 (Bombeiros).",
+   "fonte": "Fonte: Em Pauta Avaré, publicado em 27/12/2026.",
+   "link": "https://empautaavare.com.br/materia/temporal-inunda-rua-na-vila-martins-iii-e-causa-estragos-em-clube-de-a-my67cyk6"
+  },
+  {
+   "id": "arvore-vila-operaria",
+   "tag": "Cidade • 27/12",
+   "titulo": "Árvore caída na Vila Operária",
+   "texto": "Relato de árvore caída na Rua Luiz Carlos Montebugniolle Chaim, na Vila Operária, em Avaré. Motoristas e pedestres devem redobrar a atenção no trecho.",
+   "fonte": "Fonte: Jornal Daniela Work (@dannielawork), relato publicado em 27/12/2026.",
+   "link": "https://www.instagram.com/p/DhdqapeFmTH/"
+  },
+  {
+   "id": "ponto-facultativo",
    "tag": "Cidade e serviço",
-   "texto": "Urgência e emergência em saúde, Farmácia Municipal Central, assistência social 24 horas, limpeza e varrição seguem mantidos. A Feira da Lua foi antecipada para quarta, 30, das 17h às 22h30, na Concha Acústica.",
    "titulo": "Quinta, 31, tem ponto facultativo: veja o que continua funcionando",
-   "id": "ponto-facultativo"
+   "texto": "Urgência e emergência em saúde, Farmácia Municipal Central, assistência social 24 horas, limpeza e varrição seguem mantidos. A Feira da Lua foi antecipada para hoje, quarta, 30, das 17h às 22h30, na Concha Acústica.",
+   "fonte": "Conferido em 29/12/2026. Prefeitura de Avaré e Semanário Oficial citados na matéria.",
+   "link": "https://empautaavare.com.br/materia/ponto-facultativo-na-quinta-31-veja-o-que-abre-e-fecha-em-avare-no-ano-my65st54"
   },
   {
-   "fonte": "Conferido em 29/12/2026 na matéria com fontes oficiais citadas.",
-   "link": "https://empautaavare.com.br/materia/ponto-facultativo-na-quinta-31-veja-o-que-abre-e-fecha-em-avare-no-ano-my65st54",
+   "id": "facilita",
    "tag": "Serviço",
-   "texto": "Quem tem dívida com o município precisa ficar atento ao prazo do Facilita Avaré. Atendimento de Tributação no Centro Administrativo, Rua Rio Grande do Sul, 1.810.",
-   "titulo": "Desconto em dívida municipal termina quarta, 30, às 15h30",
-   "id": "facilita"
+   "titulo": "Prazo do Facilita Avaré terminou hoje, 30, às 15h30",
+   "texto": "Terminou hoje, quarta, 30, às 15h30, o prazo do desconto em dívida municipal do Facilita Avaré. Atendimento de Tributação no Centro Administrativo, Rua Rio Grande do Sul, 1.810.",
+   "fonte": "Conferido em 30/12/2026 na matéria com fontes oficiais citadas.",
+   "link": "https://empautaavare.com.br/materia/ponto-facultativo-na-quinta-31-veja-o-que-abre-e-fecha-em-avare-no-ano-my65st54"
   },
   {
-   "fonte": "Matéria atualizada em 29/12/2026.",
-   "link": "https://www.aconteceavare.com.br/avare-decreta-situacao-emergencia-180-dias-cria-grupo",
+   "id": "emergencia",
    "tag": "Cidade",
-   "texto": "O Decreto nº 8.957, de 8 de dezembro de 2026, foi publicado no Semanário Oficial Eletrônico nº 2895, de 9 de dezembro. Também foi criado grupo de trabalho de reconstrução.",
    "titulo": "Avaré decretou emergência por 180 dias após as chuvas",
-   "id": "emergencia"
-  },
-  {
-   "fonte": "Publicado pela Prefeitura em 22/12/2026; confirme antes de ir.",
-   "link": "https://avare.sp.gov.br/posto-de-atendimento-ao-trabalhador-divulga-vagas-de-emprego-17/",
-   "tag": "Emprego",
-   "texto": "Vagas como atendente de lanchonete, motorista de ônibus urbano, operador de caixa, vendedor e outras. PAT no Resolve Fácil, Avenida Major Rangel, 1800. Telefone (14) 3732-1414.",
-   "titulo": "PAT divulgou vagas em várias áreas; lista pode mudar sem aviso",
-   "id": "pat-vagas"
+   "texto": "O Decreto nº 8.957, de 8 de dezembro de 2026, foi publicado no Semanário Oficial Eletrônico nº 2895, de 9 de dezembro. Também foi criado grupo de trabalho de reconstrução.",
+   "fonte": "Matéria atualizada em 29/12/2026.",
+   "link": "https://www.aconteceavare.com.br/avare-decreta-situacao-emergencia-180-dias-cria-grupo"
   }
  ]
 }
