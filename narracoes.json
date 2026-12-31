@@ -601,5 +601,36 @@
    }
   ],
   "bytes": 351597
+ },
+ "fampop-reconhecimento": {
+  "audio": "assets/narracoes/fampop-reconhecimento.mp3",
+  "duracao": 54.56,
+  "legendas": [
+   {
+    "ate": 9.27,
+    "texto": "Cultura em Avaré. A FAMPOP conquistou reconhecimento nacional e projeta Avaré no cenário da música brasileira."
+   },
+   {
+    "ate": 17.24,
+    "texto": "O festival avareense foi eleito destaque de dois mil e vinte e seis na categoria Comissão Julgadora."
+   },
+   {
+    "ate": 29.2,
+    "texto": "A quadragésima terceira edição, realizada de quinze a dezoito de outubro, distribuiu mais de cinquenta e oito mil reais em premiações, um recorde histórico."
+   },
+   {
+    "ate": 36.56,
+    "texto": "A canção vencedora foi Versos de um Canto que se Espalha, interpretada por Paulo Monarco."
+   },
+   {
+    "ate": 48.35,
+    "texto": "A programação valorizou a cantora avareense Fernanda Freitas e o músico Thiago K, além de Paulo Miklos e do violeiro Almir Sater, patrono do festival."
+   },
+   {
+    "ate": 54.54,
+    "texto": "Fonte: Em Pauta Avaré, publicado nesta quarta-feira, dia trinta de dezembro."
+   }
+  ],
+  "bytes": 437037
  }
 }
