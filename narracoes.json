@@ -632,5 +632,36 @@
    }
   ],
   "bytes": 437037
+ },
+ "sabesp-poco-p8": {
+  "audio": "assets/narracoes/sabesp-poco-p8.mp3",
+  "duracao": 65.52,
+  "legendas": [
+   {
+    "ate": 12.71,
+    "texto": "Água em Avaré. A Sabesp faz manutenção emergencial no poço P oito, e o abastecimento caiu em bairros da cidade nesta quinta-feira, dia trinta e um."
+   },
+   {
+    "ate": 22.06,
+    "texto": "Segundo o aviso da companhia, uma avaria no poço comprometeu a produção e baixou o nível dos reservatórios."
+   },
+   {
+    "ate": 36.55,
+    "texto": "Os bairros citados são Três Marias, Jardim Vera Cruz, Alto da Boa Vista, Jardim Europa um, dois e três, Boa Vista e o Conjunto Habitacional Emílio Immos."
+   },
+   {
+    "ate": 46.43,
+    "texto": "As equipes trabalham no reparo, com previsão de normalização gradual ao longo desta quinta. A orientação é usar a água com consciência."
+   },
+   {
+    "ate": 56.48,
+    "texto": "Para registrar falta de água, ligue zero oitocentos, zero cinco cinco, zero um nove cinco, ou chame no WhatsApp da Sabesp."
+   },
+   {
+    "ate": 65.49,
+    "texto": "Fonte: aviso da Sabesp republicado pelo Jornal Diário Avaré, na noite de quarta-feira, dia trinta de dezembro."
+   }
+  ],
+  "bytes": 524589
  }
 }
