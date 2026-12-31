@@ -2,6 +2,22 @@
  "atualizado_em": "2026-12-31",
  "noticias": [
   {
+   "id": "paula-faria-secretaria-animal",
+   "tag": "Cidade • 31/12",
+   "titulo": "Veterinária Paula Faria assume Secretaria de Proteção e Bem-Estar Animal nesta sexta, 1º",
+   "texto": "A médica veterinária Paula Faria da Silva, de 40 anos, assume nesta sexta, 1º de janeiro, a Secretaria Municipal de Proteção e Bem-Estar Animal de Avaré. A nomeação foi oficializada pelo Decreto nº 8.970, de 29/12/2026, publicado no Semanário Oficial de quarta, 30. Ela assume a pasta até então comandada interinamente por Gerson Fiuza Cardoso, que permanece na Secretaria de Agricultura e Abastecimento. A secretaria, criada em janeiro de 2025, cuida de resgate de animais abandonados ou vítimas de maus-tratos, adoção responsável, castração e identificação animal e atendimento de denúncias.",
+   "fonte": "Fonte: Em Pauta Avaré, publicado em 31/12/2026, com Decreto nº 8.970/2026 no Semanário Oficial.",
+   "link": "https://empautaavare.com.br/materia/veterinaria-paula-faria-assume-secretaria-de-protecao-e-bem-estar-anim-mybq428d"
+  },
+  {
+   "id": "sao-silvestre-estrutura",
+   "tag": "Esporte • 31/12",
+   "titulo": "São Silvestre de Avaré: pódio e painel já montados na Concha Acústica para a corrida desta quinta, 31",
+   "texto": "A Concha Acústica já recebe os preparativos da 80ª Corrida Elias de Almeida Ward, a tradicional São Silvestre de Avaré: pódio e painel estão montados para a prova desta quinta, 31, com corrida de 7 km, caminhada de 3 km e Corrida Kids gratuita (3 a 15 anos). Premiação de mais de R$ 50 mil, segundo a Prefeitura. Atenção ao horário: a Prefeitura divulgou largada às 18h e a plataforma da competição informa 18h30 — confirme com a organização. Retirada dos kits nesta quinta, das 14h às 17h, na Concha Acústica, com comprovante de pagamento.",
+   "fonte": "Fonte: Em Pauta Avaré, publicado em 31/12/2026, com informações da Prefeitura de Avaré e da plataforma MyRunning.",
+   "link": "https://empautaavare.com.br/materia/sao-silvestre-de-avare-estrutura-comeca-a-tomar-forma-para-a-80-corrid-mybnqm1e"
+  },
+  {
    "id": "sabesp-poco-p8",
    "tag": "Água • 31/12",
    "titulo": "Sabesp faz manutenção emergencial no poço P8 e abastecimento cai em bairros de Avaré",
