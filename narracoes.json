@@ -663,5 +663,51 @@
    }
   ],
   "bytes": 524589
+ },
+ "paula-faria-secretaria-animal": {
+  "audio": "assets/narracoes/paula-faria-secretaria-animal.mp3",
+  "duracao": 48.19,
+  "legendas": [
+   {
+    "ate": 13.53,
+    "texto": "Cidade em Avaré. A médica veterinária Paula Faria da Silva assume, nesta sexta-feira, dia primeiro de janeiro, a Secretaria Municipal de Proteção e Bem-Estar Animal."
+   },
+   {
+    "ate": 26.02,
+    "texto": "A nomeação foi oficializada pelo Decreto número oito mil, novecentos e setenta, de vinte e nove de dezembro, publicado no Semanário Oficial desta quarta-feira, dia trinta."
+   },
+   {
+    "ate": 35.81,
+    "texto": "Ela assume a pasta que estava interinamente com Gerson Fiuza Cardoso, que segue na Secretaria de Agricultura e Abastecimento."
+   },
+   {
+    "ate": 48.17,
+    "texto": "A secretaria cuida de resgate de animais abandonados ou vítimas de maus-tratos, adoção responsável, castração, identificação animal e atendimento de denúncias."
+   }
+  ],
+  "bytes": 386157
+ },
+ "sao-silvestre-estrutura": {
+  "audio": "assets/narracoes/sao-silvestre-estrutura.mp3",
+  "duracao": 48.71,
+  "legendas": [
+   {
+    "ate": 14.79,
+    "texto": "Esporte em Avaré. A estrutura da octogésima Corrida Elias de Almeida Ward, a tradicional São Silvestre de Avaré, já está montada na Concha Acústica, com pódio e painel prontos."
+   },
+   {
+    "ate": 28.11,
+    "texto": "A prova é nesta quinta-feira, dia trinta e um, com corrida de sete quilômetros, caminhada de três quilômetros e Corrida Kids gratuita para crianças e adolescentes de três a quinze anos."
+   },
+   {
+    "ate": 39.29,
+    "texto": "Atenção ao horário: a Prefeitura divulgou largada às seis da tarde, e a plataforma da competição informa seis e meia. Confirme com a organização."
+   },
+   {
+    "ate": 48.69,
+    "texto": "A retirada dos kits é nesta quinta, das duas às cinco da tarde, na Concha Acústica, com o comprovante de pagamento da inscrição."
+   }
+  ],
+  "bytes": 390189
  }
 }
