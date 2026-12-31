@@ -1,6 +1,14 @@
 {
- "atualizado_em": "2026-12-30",
+ "atualizado_em": "2026-12-31",
  "noticias": [
+  {
+   "id": "sabesp-poco-p8",
+   "tag": "Água • 31/12",
+   "titulo": "Sabesp faz manutenção emergencial no poço P8 e abastecimento cai em bairros de Avaré",
+   "texto": "A Sabesp identificou avaria no poço P8, que comprometeu a produção e baixou o nível dos reservatórios, afetando o abastecimento nesta quinta, 31. Bairros citados no aviso: Três Marias, Jardim Vera Cruz, Alto da Boa Vista, Jardim Europa I, II e III, Boa Vista e Conjunto Habitacional Emílio Immos. As equipes trabalham no reparo, com normalização gradual ao longo da quinta; a orientação é usar a água com consciência. Para registrar: 0800 055 0195 ou WhatsApp (11) 3388-8000.",
+   "fonte": "Fonte: aviso da Sabesp republicado pelo Jornal Diário Avaré em 30/12/2026 à noite; conferido em 31/12/2026.",
+   "link": "https://www.facebook.com/diarioavare/posts/pfbid02W3G4NLmDAtUZR8TuD3RboAUZNNhtDRnYEjjEuwUFYG7r6iv5U9gRFWccSQpBrgsPl"
+  },
   {
    "id": "fampop-reconhecimento",
    "tag": "Cultura • 30/12",
