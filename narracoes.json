@@ -709,5 +709,97 @@
    }
   ],
   "bytes": 390189
+ },
+ "acidente-sp255-km271": {
+  "audio": "assets/narracoes/acidente-sp255-km271.mp3",
+  "duracao": 44.89,
+  "legendas": [
+   {
+    "ate": 14.58,
+    "texto": "Trânsito em Avaré. Um acidente entre dois veículos deixou uma pessoa ferida e interditou os dois sentidos da Rodovia João Mellão, a SP dois cinco cinco, na noite de quinta-feira, dia trinta e um."
+   },
+   {
+    "ate": 23.93,
+    "texto": "Segundo a Motiva SPVias, o acidente foi no quilômetro duzentos e setenta e um, e os veículos bateram na lateral."
+   },
+   {
+    "ate": 32.38,
+    "texto": "Uma pessoa teve ferimentos leves e foi levada ao pronto-socorro da cidade. Outras quatro saíram ilesas."
+   },
+   {
+    "ate": 44.87,
+    "texto": "Todas as faixas foram interditadas para o atendimento, e não houve registro de congestionamento. Fonte: g um Itapetininga e Região, com informações da concessionária."
+   }
+  ],
+  "bytes": 359661
+ },
+ "cachorra-fogos-denuncia": {
+  "audio": "assets/narracoes/cachorra-fogos-denuncia.mp3",
+  "duracao": 49.58,
+  "legendas": [
+   {
+    "ate": 7.97,
+    "texto": "Pets em Avaré. Uma tutora relatou em rede social a morte da cachorra em meio aos fogos da virada."
+   },
+   {
+    "ate": 17.76,
+    "texto": "Atenção: é relato da fonte. A causa da morte não tem confirmação oficial e só pode ser confirmada por um médico-veterinário."
+   },
+   {
+    "ate": 28.42,
+    "texto": "Fogos com estampido são proibidos em Avaré e em todo o estado. Maus-tratos contra cães e gatos podem levar a até cinco anos de reclusão."
+   },
+   {
+    "ate": 49.56,
+    "texto": "Para denunciar enquanto os fogos acontecem, ligue cento e noventa. A Secretaria Municipal da Proteção e do Bem-Estar Animal atende pelo quatorze, três sete um um, dois cinco três três. Fonte: Em Pauta Avaré, publicado nesta sexta-feira, dia primeiro de janeiro."
+   }
+  ],
+  "bytes": 397293
+ },
+ "sabesp-novas-tarifas-2027": {
+  "audio": "assets/narracoes/sabesp-novas-tarifas-2027.mp3",
+  "duracao": 45.32,
+  "legendas": [
+   {
+    "ate": 8.44,
+    "texto": "Água em Avaré. As novas tarifas da Sabesp entraram em vigor nesta sexta-feira, dia primeiro de janeiro."
+   },
+   {
+    "ate": 15.72,
+    "texto": "O reajuste médio é de seis vírgula dois por cento e alcança as contas com consumo de dezembro."
+   },
+   {
+    "ate": 28.25,
+    "texto": "Para até dez mil litros por mês, com água e esgoto, a conta residencial de referência vai de setenta e cinco reais e trinta e nove centavos a oitenta reais e cinco centavos."
+   },
+   {
+    "ate": 45.3,
+    "texto": "Moradores de bairros como a Vila Jardim relataram falta de água no dia trinta de dezembro. Para registrar, ligue zero oitocentos, zero cinco cinco, zero um nove cinco, e guarde o protocolo. Fonte: Em Pauta Avaré."
+   }
+  ],
+  "bytes": 363117
+ },
+ "mega-virada-65-quadras-avare": {
+  "audio": "assets/narracoes/mega-virada-65-quadras-avare.mp3",
+  "duracao": 37.37,
+  "legendas": [
+   {
+    "ate": 11.66,
+    "texto": "Economia em Avaré. Apostas registradas na cidade tiveram sessenta e cinco quadras premiadas na Mega da Virada, somando mais de vinte e seis mil e quinhentos reais."
+   },
+   {
+    "ate": 19.32,
+    "texto": "Foram trinta e oito registros de apostas premiadas em Avaré, alguns com mais de uma quadra."
+   },
+   {
+    "ate": 28.59,
+    "texto": "Os números sorteados foram zero cinco, quinze, trinta e cinco, quarenta e nove, cinquenta e quatro e cinquenta e nove."
+   },
+   {
+    "ate": 37.34,
+    "texto": "Quem acertou tem noventa dias para retirar o prêmio. Fonte: Em Pauta Avaré, com dados da Caixa Econômica Federal."
+   }
+  ],
+  "bytes": 299373
  }
 }
