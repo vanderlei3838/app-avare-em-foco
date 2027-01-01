@@ -1,6 +1,38 @@
 {
- "atualizado_em": "2026-12-31",
+ "atualizado_em": "2027-01-01",
  "noticias": [
+  {
+   "id": "acidente-sp255-km271",
+   "tag": "Trânsito • 31/12",
+   "titulo": "Acidente entre dois veículos deixa uma pessoa ferida e interdita a SP-255 em Avaré",
+   "texto": "Um acidente entre dois veículos deixou uma pessoa ferida e interditou os dois sentidos da Rodovia João Mellão (SP-255), em Avaré, na noite de quinta, 31. Segundo a Motiva SPVias, foi no km 271 e os veículos bateram na lateral. Uma pessoa teve ferimentos leves e foi levada ao pronto-socorro da cidade; outras quatro saíram ilesas. Todas as faixas foram interditadas para o atendimento e não houve registro de congestionamento.",
+   "fonte": "Fonte: g1 Itapetininga e Região, com informações da Motiva SPVias, publicado em 01/01/2027 às 15h37; ocorrência na noite de 31/12/2026.",
+   "link": "https://vidagospelradio.redederadio.com.br/news/viewAuto/acidente-entre-dois-veiculos-deixa-uma-pessoa-ferida-e-interdita-rodovia-em-avare"
+  },
+  {
+   "id": "cachorra-fogos-denuncia",
+   "tag": "Pets • 01/01",
+   "titulo": "Tutora relata morte de cachorra em meio a fogos; saiba onde denunciar em Avaré",
+   "texto": "Uma tutora relatou em rede social a morte da cachorra em meio aos fogos da virada, em Avaré. É relato da fonte, sem confirmação oficial da causa, que só um médico-veterinário pode confirmar. Fogos com estampido são proibidos em Avaré pela Lei Municipal nº 2.358/2020, com multa de R$ 2.600 em 2027, e no estado pela Lei nº 17.389/2021. Maus-tratos contra cães e gatos podem levar a até cinco anos de reclusão. Para denunciar: Polícia Militar 190 enquanto os fogos acontecem; Secretaria Municipal da Proteção e do Bem-Estar Animal (14) 3711-2533; Polícia Civil 197; Delegacia Eletrônica de Proteção Animal em webdenuncia.sp.gov.br/depa.",
+   "fonte": "Fonte: Em Pauta Avaré, publicado em 01/01/2027, a partir de relato em rede social e das leis municipal e estadual; causa da morte sem confirmação oficial.",
+   "link": "https://empautaavare.com.br/materia/tutora-relata-morte-de-cachorra-em-meio-a-fogos-saiba-onde-denunciar-e-mydbqod1"
+  },
+  {
+   "id": "sabesp-novas-tarifas-2027",
+   "tag": "Água • 01/01",
+   "titulo": "Avaré começa 2027 com novas tarifas da Sabesp, em meio a reclamações sobre falta de água",
+   "texto": "O reajuste médio de 6,2% nas tarifas da Sabesp entrou em vigor nesta sexta, 1º, e alcança contas com consumo de dezembro. Para até 10 mil litros por mês, com água e esgoto, a conta residencial de referência vai de R$ 75,39 a R$ 80,05. Em Avaré, moradores de bairros como a Vila Jardim relataram interrupções no abastecimento em 30 de dezembro. Para registrar falta de água ou divergência na cobrança, guarde o protocolo: 0800 055 0195 ou WhatsApp (11) 3388-8000.",
+   "fonte": "Fonte: Em Pauta Avaré, publicado em 01/01/2027, com deliberações da Arsesp de 30/11 e 29/12/2026.",
+   "link": "https://empautaavare.com.br/materia/avare-comeca-2027-com-novas-tarifas-da-sabesp-em-meio-a-reclamacoes-so-myd9qboo"
+  },
+  {
+   "id": "mega-virada-65-quadras-avare",
+   "tag": "Economia • 01/01",
+   "titulo": "Avaré tem 65 quadras premiadas na Mega da Virada, somando R$ 26.569,93",
+   "texto": "Apostas registradas em Avaré tiveram 65 premiações na quadra da Mega da Virada 2026, somando R$ 26.569,93, segundo levantamento do Em Pauta Avaré com dados da Caixa. Foram 38 registros de apostas premiadas na cidade, alguns com mais de uma quadra; a Lotérica A Favorita teve o maior valor acumulado na faixa, R$ 12.263,06. O concurso 3100 sorteou 05, 15, 35, 49, 54 e 59. Quem acertou tem 90 dias para retirar o prêmio. O levantamento considera o município de registro da aposta, não necessariamente onde mora o ganhador.",
+   "fonte": "Fonte: Em Pauta Avaré, publicado em 01/01/2027 às 14h08, com dados da Caixa Econômica Federal do concurso 3100.",
+   "link": "https://empautaavare.com.br/materia/avare-lidera-premiacoes-da-mega-da-virada-na-regiao-com-65-quadras-ita-myd8yrqw"
+  },
   {
    "id": "paula-faria-secretaria-animal",
    "tag": "Cidade • 31/12",
