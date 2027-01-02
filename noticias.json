@@ -2,6 +2,14 @@
  "atualizado_em": "2027-01-01",
  "noticias": [
   {
+   "id": "policial-motociclista-bloqueio",
+   "tag": "Polícia • 30/12",
+   "titulo": "Motociclista de 18 anos é preso após tentar fugir de bloqueio em Avaré",
+   "texto": "Um jovem de 18 anos foi preso na noite de quarta-feira (30) durante operação de bloqueio e fiscalização de motocicletas na Avenida Salim Curiati, em Avaré. Segundo a Polícia Militar, equipes da Força Tática e da ROCAM deram ordem de parada; ele tentou fugir, caiu com a moto e ainda correu a pé por cerca de 150 metros antes de ser alcançado. A motocicleta foi apreendida e o jovem, levado ao Plantão Policial, permaneceu à disposição da Justiça e deve responder por resistência. A PM informou que os bloqueios vão continuar.",
+   "fonte": "Fontes: Jornal Acontece Avaré (31/12/2026) e Jornalístico Avaré (31/12/2026), com informações da Polícia Militar. Paulista FM News conferida em 01/01/2027, sem publicação policial nova localizada nos canais públicos acessados.",
+   "link": "https://www.aconteceavare.com.br/operacao-contra-motoqueiros-jovem-18-anos-foge-bloqueio"
+  },
+  {
    "id": "acidente-sp255-km271",
    "tag": "Trânsito • 31/12",
    "titulo": "Acidente entre dois veículos deixa uma pessoa ferida e interdita a SP-255 em Avaré",
