@@ -425,22 +425,21 @@
  },
  "transito-bmw-paulo-novaes": {
   "audio": "assets/narracoes/transito-bmw-paulo-novaes.mp3",
-  "duracao": 34.23,
+  "duracao": 34.96,
   "legendas": [
    {
-    "ate": 13.84,
-    "texto": "Trânsito em Avaré. Uma colisão envolvendo uma BMW branca foi registrada na Avenida Paulo Novaes, em frente ao Cemitério, na terça-feira, dia vinte e nove de dezembro."
+    "ate": 14.23,
+    "texto": "Paulista FM News, reportagem de Dandara Donizeti. Uma BMW bateu contra um poste na Avenida Prefeito Paulo Novaes, em frente ao Cemitério Municipal, na terça-feira, dia vinte e nove de dezembro."
    },
    {
-    "ate": 24.98,
-    "texto": "A polícia atendeu a ocorrência. O Jornal Daniela Work também relatou o acidente próximo ao cemitério, sem informação sobre os envolvidos."
+    "ate": 25.28,
+    "texto": "Segundo as informações publicadas, a motorista perdeu o controle antes da colisão. Ela e uma criança de dois anos saíram ilesas."
    },
    {
-    "ate": 34.2,
-    "texto": "Fontes: Folha de Avaré e Região, Jornal Diário Avaré e Jornal Daniela Work, do dia vinte e nove de dezembro."
+    "ate": 34.94,
+    "texto": "Bombeiros e Polícia Militar atenderam a ocorrência, e a avenida ficou parcialmente interditada, com trânsito lento na região."
    }
-  ],
-  "bytes": 274413
+  ]
  },
  "transito-capotamento-paranapanema": {
   "audio": "assets/narracoes/transito-capotamento-paranapanema.mp3",
@@ -824,5 +823,55 @@
    }
   ],
   "bytes": 390573
+ },
+ "policial-paulista-urubu": {
+  "audio": "assets/narracoes/policial-paulista-urubu.mp3",
+  "duracao": 41.06,
+  "legendas": [
+   {
+    "ate": 7.14,
+    "texto": "Paulista FM News. Reportagem policial da Paulista, de seis de outubro, em Avaré."
+   },
+   {
+    "ate": 18.06,
+    "texto": "Um homem foi levado ao Plantão Policial depois de ser encontrado com um urubu morto e relatar que tinha ingerido parte da ave embebida em cachaça."
+   },
+   {
+    "ate": 26.25,
+    "texto": "Policiais militares disseram que ele estava à beira da via, admitiu o fato e tinha antecedentes."
+   },
+   {
+    "ate": 41.04,
+    "texto": "Ele foi levado à delegacia e depois a atendimento médico, ficando à disposição das autoridades. Fonte: Paulista FM News, reportagem publicada em seis de outubro de dois mil e vinte e seis."
+   }
+  ]
+ },
+ "paulista-operacao-conjunta": {
+  "audio": "assets/narracoes/paulista-operacao-conjunta.mp3",
+  "duracao": 20.91,
+  "legendas": [
+   {
+    "ate": 8.01,
+    "texto": "Paulista FM News, no Facebook da Paulista FM Avaré. Operação conjunta das polícias em Avaré."
+   },
+   {
+    "ate": 20.89,
+    "texto": "A publicação aparecia como de seis semanas na conferência de primeiro de janeiro. Os detalhes completos estão na página da Paulista; aqui, só o que foi conferido, sem inventar."
+   }
+  ]
+ },
+ "paulista-sargento-arca": {
+  "audio": "assets/narracoes/paulista-sargento-arca.mp3",
+  "duracao": 21.13,
+  "legendas": [
+   {
+    "ate": 6.18,
+    "texto": "Paulista FM News, reportagem de Dandara Donizeti no Plantão Policial de Avaré."
+   },
+   {
+    "ate": 21.11,
+    "texto": "Na publicação, o Sargento Arca traz detalhes de ocorrência, ao lado da repórter. Aparecia como de seis semanas na conferência de primeiro de janeiro; detalhes completos na página da Paulista."
+   }
+  ]
  }
 }
