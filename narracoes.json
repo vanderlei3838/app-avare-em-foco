@@ -801,5 +801,28 @@
    }
   ],
   "bytes": 299373
+ },
+ "policial-motociclista-bloqueio": {
+  "audio": "assets/narracoes/policial-motociclista-bloqueio.mp3",
+  "duracao": 48.76,
+  "legendas": [
+   {
+    "ate": 12.66,
+    "texto": "Polícia em Avaré. Um motociclista de 18 anos foi preso na noite de quarta-feira, dia 30, durante uma operação de bloqueio na Avenida Salim Curiati."
+   },
+   {
+    "ate": 24.24,
+    "texto": "Segundo a Polícia Militar, equipes da Força Tática e da ROCAM deram ordem de parada. O jovem não obedeceu, tentou fugir e caiu com a moto."
+   },
+   {
+    "ate": 35.68,
+    "texto": "Ele ainda correu a pé por cerca de 150 metros, mas foi alcançado. A motocicleta foi apreendida e ele foi levado ao Plantão Policial."
+   },
+   {
+    "ate": 48.73,
+    "texto": "O jovem permaneceu à disposição da Justiça e deve responder por resistência. Fonte: Jornal Acontece Avaré e Jornalístico Avaré, com informações da Polícia Militar."
+   }
+  ],
+  "bytes": 390573
  }
 }
