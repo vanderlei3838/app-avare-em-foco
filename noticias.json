@@ -2,6 +2,38 @@
  "atualizado_em": "2027-01-01",
  "noticias": [
   {
+   "id": "transito-bmw-paulo-novaes",
+   "tag": "Paulista FM News • Polícia • 29/12",
+   "titulo": "Paulista FM News: BMW bate contra poste na Avenida Paulo Novaes",
+   "texto": "Reportagem de Dandara Donizeti: BMW bateu contra poste em frente ao Cemitério Municipal na manhã de terça, 29/12. Motorista e criança de 2 anos ilesas; Bombeiros e PM atenderam.",
+   "fonte": "Fonte: Paulista FM News, reportagem de Dandara Donizeti no Facebook da Paulista FM Avaré, 29/12/2026.",
+   "link": "https://www.facebook.com/profile.php?id=100049058212200"
+  },
+  {
+   "id": "paulista-operacao-conjunta",
+   "tag": "Paulista FM News • Polícia • há 6 sem",
+   "titulo": "Paulista FM News: operação conjunta das polícias em Avaré",
+   "texto": "Publicação da Paulista FM Avaré no Facebook, aparecia como de seis semanas em 01/01/2027. Detalhes completos na página da Paulista.",
+   "fonte": "Fonte: Paulista FM Avaré / Paulista FM News no Facebook, conferido em 01/01/2027.",
+   "link": "https://www.facebook.com/profile.php?id=100049058212200"
+  },
+  {
+   "id": "paulista-sargento-arca",
+   "tag": "Paulista FM News • Polícia • há 6 sem",
+   "titulo": "Paulista FM News: Sargento Arca traz detalhes no Plantão, com Dandara Donizeti",
+   "texto": "Reportagem de Dandara Donizeti no Plantão Policial, publicação aparecia como de seis semanas em 01/01/2027. Detalhes completos na página da Paulista.",
+   "fonte": "Fonte: Paulista FM Avaré / Paulista FM News, reportagem de Dandara Donizeti, conferido em 01/01/2027.",
+   "link": "https://www.facebook.com/profile.php?id=100049058212200"
+  },
+  {
+   "id": "policial-paulista-urubu",
+   "tag": "Paulista FM News • Polícia • 06/10",
+   "titulo": "Paulista FM News: homem é levado ao Plantão após caso com urubu em Avaré",
+   "texto": "Reportagem policial da Paulista FM News, de 06/10/2026: homem encontrado à beira da via com um urubu morto relatou ter ingerido parte da ave embebida em cachaça. Levado ao Plantão Policial e depois a atendimento médico, ficou à disposição das autoridades.",
+   "fonte": "Fonte: Paulista FM News, reportagem policial publicada em 06/10/2026.",
+   "link": "https://www.facebook.com/reel/1815015236507160/"
+  },
+  {
    "id": "policial-motociclista-bloqueio",
    "tag": "Polícia • 30/12",
    "titulo": "Motociclista de 18 anos é preso após tentar fugir de bloqueio em Avaré",
